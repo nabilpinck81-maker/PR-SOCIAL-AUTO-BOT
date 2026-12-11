@@ -1,11 +1,9 @@
-import time
 from datetime import datetime
 
-def bot():
-    print("PR SOCIAL AUTO BOT démarré !")
-    while True:
-        print("Bot actif :", datetime.now())
-        time.sleep(60)
+def main():
+    print("PR SOCIAL BOT")
+    print("Statut : opérationnel")
+    print("Vérification :", datetime.now())
 
 if __name__ == "__main__":
-    bot()
+    main()
